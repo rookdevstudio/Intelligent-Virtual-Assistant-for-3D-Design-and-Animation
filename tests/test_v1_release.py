@@ -17,7 +17,21 @@ class ReleaseTests(unittest.TestCase):
     def test_health_endpoint(self):
         result=json.loads(self.fetch('/api/health')[1])['checks'];self.assertTrue(result['Ready-to-run UI']['available']);self.assertTrue(result['ROOK-MIND weights']['available'])
     def test_startup_without_site_packages(self):
-        r=subprocess.run([sys.executable,'-S','web_studio.py','--check'],cwd=web_studio.ROOT,capture_output=True,timeout=10);self.assertEqual(r.returncode,0,r.stderr);self.assertIn(b'Loaded',r.stdout)
+        # Check the same entry point in both a fresh checkout and a full AI setup.
+        for flag in ('--check-core', '--check'):
+            with self.subTest(flag=flag):
+                r = subprocess.run([sys.executable, '-S', 'web_studio.py', flag],
+                                   cwd=web_studio.ROOT, capture_output=True, timeout=20)
+                full = web_studio.local_ai.installed()
+                expected = 0 if flag == '--check-core' or full else 1
+                self.assertEqual(r.returncode, expected, r.stderr + r.stdout)
+                self.assertIn(b'Loaded', r.stdout)
+                if flag == '--check-core':
+                    self.assertIn(b'Core setup PASS', r.stdout)
+                elif full:
+                    self.assertIn(b'Qwen3 SHA-256 PASS', r.stdout)
+                else:
+                    self.assertIn(b'Local setup NEEDS ATTENTION', r.stdout)
     def test_offline_voice_validation(self):
         s=self.server.service
         with patch.object(s,'state',return_value=None),patch.object(s,'speak',return_value={'ok':True}) as speak:
