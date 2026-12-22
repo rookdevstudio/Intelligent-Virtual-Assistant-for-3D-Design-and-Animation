@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "rook_vision_tutor"
+version = "8.0.0"
+name = "ROOK Vision AI Tutor"
+tagline = "Offline AI and bilingual contextual Blender guidance"
+maintainer = "rookdevstudio"
+type = "add-on"
+blender_version_min = "4.2.0"
+# Optional context sharing writes a small JSON file to the local user data folder.
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Optional local Blender context handoff to the desktop assistant"
