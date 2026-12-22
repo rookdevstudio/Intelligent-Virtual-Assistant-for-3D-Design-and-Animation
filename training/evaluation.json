@@ -1,0 +1,467 @@
+{
+  "classes": 27,
+  "seed_training_examples": 162,
+  "training_rows": 648,
+  "held_out_rows": 54,
+  "correct": 47,
+  "rejected_known": 5,
+  "unknown_rows": 12,
+  "unknown_rejected": 12,
+  "weights_bytes": 683374,
+  "mean_inference_ms_including_first_load": 0.382,
+  "results": [
+    {
+      "text": "how to rotate the view",
+      "expected": "Navigation",
+      "topic": "Navigation",
+      "score": 0.6583,
+      "coverage": 1.0
+    },
+    {
+      "text": "viewport நகர்த்த வேண்டும்",
+      "expected": "Navigation",
+      "topic": "Navigation",
+      "score": 0.3996,
+      "coverage": 0.9733
+    },
+    {
+      "text": "create a sphere",
+      "expected": "Add and transform mesh",
+      "topic": null,
+      "score": 0.2411,
+      "coverage": 0.7556
+    },
+    {
+      "text": "பொருளை பெரிதாக்குவது எப்படி",
+      "expected": "Add and transform mesh",
+      "topic": null,
+      "score": 0.1878,
+      "coverage": 0.4815
+    },
+    {
+      "text": "pull out a face using extrude",
+      "expected": "Edit mesh / extrusion",
+      "topic": "Edit mesh / extrusion",
+      "score": 0.9223,
+      "coverage": 0.8571
+    },
+    {
+      "text": "முகப்பை நீட்டிக்க வேண்டும் extrude",
+      "expected": "Edit mesh / extrusion",
+      "topic": "Edit mesh / extrusion",
+      "score": 0.3745,
+      "coverage": 0.6832
+    },
+    {
+      "text": "make several loop cuts",
+      "expected": "Loop cuts",
+      "topic": "Loop cuts",
+      "score": 0.9626,
+      "coverage": 0.7077
+    },
+    {
+      "text": "mesh loop cut வேண்டும்",
+      "expected": "Loop cuts",
+      "topic": "Loop cuts",
+      "score": 0.9104,
+      "coverage": 1.0
+    },
+    {
+      "text": "smooth sharp corners with bevel",
+      "expected": "Bevel edges",
+      "topic": "Bevel edges",
+      "score": 0.8793,
+      "coverage": 0.8791
+    },
+    {
+      "text": "மூலைகளை bevel செய்ய வேண்டும்",
+      "expected": "Bevel edges",
+      "topic": "Bevel edges",
+      "score": 0.845,
+      "coverage": 0.8434
+    },
+    {
+      "text": "set subdivision levels",
+      "expected": "Modifiers / subdivision",
+      "topic": "Modifiers / subdivision",
+      "score": 0.8094,
+      "coverage": 0.8636
+    },
+    {
+      "text": "subdivision வைத்து smooth பண்ணு",
+      "expected": "Modifiers / subdivision",
+      "topic": "Modifiers / subdivision",
+      "score": 0.9393,
+      "coverage": 0.8913
+    },
+    {
+      "text": "make a symmetrical mesh",
+      "expected": "Mirror modeling",
+      "topic": "Mirror modeling",
+      "score": 0.8673,
+      "coverage": 0.8676
+    },
+    {
+      "text": "mirror மூலம் இரு பக்கம் model",
+      "expected": "Mirror modeling",
+      "topic": "Mirror modeling",
+      "score": 0.9509,
+      "coverage": 0.7412
+    },
+    {
+      "text": "give the object a red material",
+      "expected": "Materials and color",
+      "topic": "Materials and color",
+      "score": 0.7547,
+      "coverage": 0.8966
+    },
+    {
+      "text": "material நிறம் கொடுக்க",
+      "expected": "Materials and color",
+      "topic": "Materials and color",
+      "score": 0.9779,
+      "coverage": 0.8485
+    },
+    {
+      "text": "create uv coordinates",
+      "expected": "UV unwrapping",
+      "topic": "UV unwrapping",
+      "score": 0.4315,
+      "coverage": 0.6984
+    },
+    {
+      "text": "uv seam வைத்து unwrap பண்ணு",
+      "expected": "UV unwrapping",
+      "topic": "UV unwrapping",
+      "score": 0.9638,
+      "coverage": 0.8228
+    },
+    {
+      "text": "paint directly on a texture",
+      "expected": "Texture painting",
+      "topic": "Texture painting",
+      "score": 0.985,
+      "coverage": 0.7975
+    },
+    {
+      "text": "texture மீது paint செய்ய வேண்டும்",
+      "expected": "Texture painting",
+      "topic": "Texture painting",
+      "score": 0.8141,
+      "coverage": 0.8969
+    },
+    {
+      "text": "switch to sculpt mode",
+      "expected": "Sculpting",
+      "topic": "Sculpting",
+      "score": 0.9831,
+      "coverage": 0.7903
+    },
+    {
+      "text": "sculpt brush வேண்டும்",
+      "expected": "Sculpting",
+      "topic": "Sculpting",
+      "score": 0.9639,
+      "coverage": 1.0
+    },
+    {
+      "text": "use geometry node editor",
+      "expected": "Geometry nodes",
+      "topic": "Geometry nodes",
+      "score": 0.9355,
+      "coverage": 1.0
+    },
+    {
+      "text": "geometry nodes group வேண்டும்",
+      "expected": "Geometry nodes",
+      "topic": "Geometry nodes",
+      "score": 0.9728,
+      "coverage": 1.0
+    },
+    {
+      "text": "frame subject with camera",
+      "expected": "Camera setup",
+      "topic": "Camera setup",
+      "score": 0.8579,
+      "coverage": 0.9054
+    },
+    {
+      "text": "camera position மாற்று",
+      "expected": "Camera setup",
+      "topic": "Camera setup",
+      "score": 0.8914,
+      "coverage": 1.0
+    },
+    {
+      "text": "set up scene lighting",
+      "expected": "Lighting",
+      "topic": "Lighting",
+      "score": 0.7939,
+      "coverage": 0.8548
+    },
+    {
+      "text": "area light அமைக்க",
+      "expected": "Lighting",
+      "topic": "Lighting",
+      "score": 0.9851,
+      "coverage": 0.7451
+    },
+    {
+      "text": "save a rendered image",
+      "expected": "Rendering",
+      "topic": "Rendering",
+      "score": 0.6822,
+      "coverage": 0.9194
+    },
+    {
+      "text": "render resolution மாற்று",
+      "expected": "Rendering",
+      "topic": "Rendering",
+      "score": 0.7735,
+      "coverage": 0.7778
+    },
+    {
+      "text": "animate with two keyframes",
+      "expected": "Keyframe animation",
+      "topic": "Keyframe animation",
+      "score": 0.9658,
+      "coverage": 0.8961
+    },
+    {
+      "text": "keyframe வைத்து நகர்த்து",
+      "expected": "Keyframe animation",
+      "topic": "Add and transform mesh",
+      "score": 0.7011,
+      "coverage": 0.8611
+    },
+    {
+      "text": "bind mesh to skeleton",
+      "expected": "Armature / rigging",
+      "topic": null,
+      "score": 0.1053,
+      "coverage": 0.6452
+    },
+    {
+      "text": "bone வைத்து rig செய்ய",
+      "expected": "Armature / rigging",
+      "topic": "Armature / rigging",
+      "score": 0.8872,
+      "coverage": 0.7903
+    },
+    {
+      "text": "make objects fall with rigid body",
+      "expected": "Physics / rigid body",
+      "topic": "Physics / rigid body",
+      "score": 0.959,
+      "coverage": 0.8646
+    },
+    {
+      "text": "rigid body physics வேண்டும்",
+      "expected": "Physics / rigid body",
+      "topic": "Physics / rigid body",
+      "score": 0.9778,
+      "coverage": 1.0
+    },
+    {
+      "text": "edit render using compositor",
+      "expected": "Compositing",
+      "topic": "Compositing",
+      "score": 0.9479,
+      "coverage": 1.0
+    },
+    {
+      "text": "compositing செய்ய வேண்டும்",
+      "expected": "Compositing",
+      "topic": "Compositing",
+      "score": 0.7349,
+      "coverage": 1.0
+    },
+    {
+      "text": "trim movie strip",
+      "expected": "Video editing",
+      "topic": null,
+      "score": 0.1869,
+      "coverage": 0.7708
+    },
+    {
+      "text": "video strip split செய்ய",
+      "expected": "Video editing",
+      "topic": "Video editing",
+      "score": 0.9615,
+      "coverage": 0.9412
+    },
+    {
+      "text": "export model to gltf",
+      "expected": "Export GLB / FBX",
+      "topic": "Export GLB / FBX",
+      "score": 0.9892,
+      "coverage": 1.0
+    },
+    {
+      "text": "fbx format வேண்டும்",
+      "expected": "Export GLB / FBX",
+      "topic": null,
+      "score": 0.1676,
+      "coverage": 0.9298
+    },
+    {
+      "text": "my cube is invisible",
+      "expected": "Troubleshoot missing object",
+      "topic": "Add and transform mesh",
+      "score": 0.6251,
+      "coverage": 0.7627
+    },
+    {
+      "text": "காணாமல் போன object தேடு",
+      "expected": "Troubleshoot missing object",
+      "topic": "Troubleshoot missing object",
+      "score": 0.7916,
+      "coverage": 0.5882
+    },
+    {
+      "text": "make a pdf from word",
+      "expected": "Desktop: PDF",
+      "topic": "Desktop: PDF",
+      "score": 0.8102,
+      "coverage": 0.8448
+    },
+    {
+      "text": "pdf format சேமிக்க",
+      "expected": "Desktop: PDF",
+      "topic": "Desktop: PDF",
+      "score": 0.7121,
+      "coverage": 0.9259
+    },
+    {
+      "text": "print my file",
+      "expected": "Desktop: Print",
+      "topic": "Desktop: Print",
+      "score": 0.7263,
+      "coverage": 1.0
+    },
+    {
+      "text": "paper print செய்ய",
+      "expected": "Desktop: Print",
+      "topic": "Desktop: Print",
+      "score": 0.8583,
+      "coverage": 0.8235
+    },
+    {
+      "text": "save my work",
+      "expected": "Desktop: Save",
+      "topic": "Desktop: Save",
+      "score": 0.598,
+      "coverage": 0.8611
+    },
+    {
+      "text": "file save செய்ய",
+      "expected": "Desktop: Save",
+      "topic": "Desktop: Save",
+      "score": 0.9517,
+      "coverage": 1.0
+    },
+    {
+      "text": "open saved file",
+      "expected": "Desktop: Open",
+      "topic": "Desktop: Open",
+      "score": 0.7108,
+      "coverage": 0.8889
+    },
+    {
+      "text": "file open செய்ய",
+      "expected": "Desktop: Open",
+      "topic": "Desktop: Open",
+      "score": 0.922,
+      "coverage": 1.0
+    },
+    {
+      "text": "locate a word on page",
+      "expected": "Desktop: Find",
+      "topic": "Desktop: Find",
+      "score": 0.7398,
+      "coverage": 0.8525
+    },
+    {
+      "text": "document text தேடு",
+      "expected": "Desktop: Find",
+      "topic": "Desktop: Find",
+      "score": 0.8341,
+      "coverage": 0.9074
+    }
+  ],
+  "unknown_results": [
+    {
+      "text": "what is the weather tomorrow",
+      "topic": null,
+      "score": 0.1218,
+      "coverage": 0.6098
+    },
+    {
+      "text": "tell me a joke",
+      "topic": null,
+      "score": 0.1348,
+      "coverage": 0.5122
+    },
+    {
+      "text": "cook rice",
+      "topic": null,
+      "score": 0.113,
+      "coverage": 0.5
+    },
+    {
+      "text": "buy groceries",
+      "topic": null,
+      "score": 0.0893,
+      "coverage": 0.5
+    },
+    {
+      "text": "who won the match",
+      "topic": null,
+      "score": 0.2284,
+      "coverage": 0.58
+    },
+    {
+      "text": "write a love poem",
+      "topic": null,
+      "score": 0.2182,
+      "coverage": 0.56
+    },
+    {
+      "text": "இன்று என்ன சாப்பிடலாம்",
+      "topic": null,
+      "score": 0.0766,
+      "coverage": 0.2576
+    },
+    {
+      "text": "வானிலை எப்படி",
+      "topic": null,
+      "score": 0.1597,
+      "coverage": 0.65
+    },
+    {
+      "text": "calculate my tax",
+      "topic": null,
+      "score": 0.1722,
+      "coverage": 0.6458
+    },
+    {
+      "text": "explain quantum mechanics",
+      "topic": null,
+      "score": 0.1087,
+      "coverage": 0.5067
+    },
+    {
+      "text": "book a train ticket",
+      "topic": null,
+      "score": 0.1142,
+      "coverage": 0.5357
+    },
+    {
+      "text": "recommend a movie",
+      "topic": null,
+      "score": 0.1286,
+      "coverage": 0.7647
+    }
+  ],
+  "limitations": "Manually authored small test set; not real-world validation. Augmented variants used only in training. No neural vision model."
+}

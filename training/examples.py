@@ -1,0 +1,32 @@
+# Original, manually authored bilingual seed utterances. Last two in each row are held out.
+# Each row has six training examples and two independent test prompts.
+EXAMPLES = {
+'Navigation': ['orbit viewport','pan the view','zoom in the viewport','view navigation controls','viewport சுழற்றுவது எப்படி','view zoom பண்ணு','how to rotate the view','viewport நகர்த்த வேண்டும்'],
+'Add and transform mesh': ['add a cube','move object on x axis','scale a mesh','rotate the cube','cube சேர்க்க வேண்டும்','object நகர்த்து','create a sphere','பொருளை பெரிதாக்குவது எப்படி'],
+'Edit mesh / extrusion': ['extrude a face','edit mesh vertices','extend selected face','extrusion in edit mode','face extrude பண்ணு','mesh vertices edit செய்ய','pull out a face using extrude','முகப்பை நீட்டிக்க வேண்டும் extrude'],
+'Loop cuts': ['insert loop cut','add edge loop','control r loop cut','split mesh with loop cuts','loop cut போடுவது எப்படி','edge loop சேர்க்க','make several loop cuts','mesh loop cut வேண்டும்'],
+'Bevel edges': ['bevel selected edges','round the cube corners','chamfer edges','control b bevel','bevel பண்ணு','edge மூலை round செய்ய','smooth sharp corners with bevel','மூலைகளை bevel செய்ய வேண்டும்'],
+'Modifiers / subdivision': ['add subdivision surface modifier','subdivide using modifier','smooth mesh with subdivision','subsurf modifier settings','subdivision modifier சேர்க்க','mesh smooth modifier வேண்டும்','set subdivision levels','subdivision வைத்து smooth பண்ணு'],
+'Mirror modeling': ['add mirror modifier','model symmetrical object','mirror mesh on x axis','symmetry using mirror','mirror modifier சேர்க்க','சமச்சீர் mirror model','make a symmetrical mesh','mirror மூலம் இரு பக்கம் model'],
+'Materials and color': ['change material color','create a new material','set base color','principled bsdf material','material color மாற்று','object நிறம் மாற்ற வேண்டும்','give the object a red material','material நிறம் கொடுக்க'],
+'UV unwrapping': ['unwrap uv','mark seams and unwrap','open uv editor','uv map the mesh','uv unwrap செய்ய','uv map seams போடு','create uv coordinates','uv seam வைத்து unwrap பண்ணு'],
+'Texture painting': ['paint texture on model','texture paint brush','create image texture paint slot','paint an image on mesh','texture paint பண்ணு','texture brush பயன்படுத்த','paint directly on a texture','texture மீது paint செய்ய வேண்டும்'],
+'Sculpting': ['sculpt a mesh','use sculpt brush','sculpting mode','clay sculpt brush strength','sculpt பண்ணுவது எப்படி','sculpt brush அளவு மாற்று','switch to sculpt mode','sculpt brush வேண்டும்'],
+'Geometry nodes': ['create geometry nodes','add transform geometry node','geometry node group','connect geometry nodes','geometry nodes சேர்க்க','node group geometry உருவாக்க','use geometry node editor','geometry nodes group வேண்டும்'],
+'Camera setup': ['add a camera','position active camera','camera view framing','set active camera','camera சேர்க்க வேண்டும்','camera view பார்க்க','frame subject with camera','camera position மாற்று'],
+'Lighting': ['add an area light','adjust light power','light the scene','change lamp intensity','light சேர்க்க வேண்டும்','light power மாற்று','set up scene lighting','area light அமைக்க'],
+'Rendering': ['render the scene','press f12 render','render image output','render engine settings','render பண்ணு','render image சேமிக்க','save a rendered image','render resolution மாற்று'],
+'Keyframe animation': ['insert animation keyframe','animate object movement','set timeline keyframes','play keyframe animation','animation keyframe போடு','timeline animation செய்ய','animate with two keyframes','keyframe வைத்து நகர்த்து'],
+'Armature / rigging': ['rig a character','add armature bones','parent mesh automatic weights','pose mode bones','armature சேர்க்க','rigging செய்ய வேண்டும்','bind mesh to skeleton','bone வைத்து rig செய்ய'],
+'Physics / rigid body': ['add rigid body physics','simulate falling objects','active passive rigid body','physics collision simulation','rigid body சேர்க்க','physics simulation பண்ணு','make objects fall with rigid body','rigid body physics வேண்டும்'],
+'Compositing': ['open compositor','composite render nodes','connect render layers to composite','image processing compositor','compositing nodes சேர்க்க','compositor பயன்படுத்த','edit render using compositor','compositing செய்ய வேண்டும்'],
+'Video editing': ['edit video strips','cut movie in video editor','split video at playhead','video sequence editor','video cut பண்ணு','video editing செய்ய','trim movie strip','video strip split செய்ய'],
+'Export GLB / FBX': ['export as glb','export fbx model','save gltf asset','export mesh for unity','glb export பண்ணு','fbx file export செய்ய','export model to gltf','fbx format வேண்டும்'],
+'Troubleshoot missing object': ['cannot find my object','object disappeared from viewport','mesh is hidden','missing object outliner','object காணவில்லை','object hide ஆகிவிட்டது','my cube is invisible','காணாமல் போன object தேடு'],
+'Desktop: PDF': ['save document as pdf','convert word to pdf','export document pdf','print to pdf','pdf ஆக மாற்று','document pdf save பண்ணு','make a pdf from word','pdf format சேமிக்க'],
+'Desktop: Print': ['print this document','open print dialog','send document to printer','print a page','print எடுக்க வேண்டும்','printer மூலம் print பண்ணு','print my file','paper print செய்ய'],
+'Desktop: Save': ['save this file','save current document','save changes to file','save project file','file சேமிக்க வேண்டும்','document save பண்ணு','save my work','file save செய்ய'],
+'Desktop: Open': ['open a file','open existing document','load a project file','browse for file','file திறக்க வேண்டும்','document open பண்ணு','open saved file','file open செய்ய'],
+'Desktop: Find': ['find text in document','search this page','find a word','search within document','word தேட வேண்டும்','text search பண்ணு','locate a word on page','document text தேடு'],
+}
+UNKNOWN=['what is the weather tomorrow','tell me a joke','cook rice','buy groceries','who won the match','write a love poem','இன்று என்ன சாப்பிடலாம்','வானிலை எப்படி','calculate my tax','explain quantum mechanics','book a train ticket','recommend a movie']

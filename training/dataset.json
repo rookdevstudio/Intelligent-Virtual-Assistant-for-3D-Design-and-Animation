@@ -1,0 +1,2828 @@
+{
+  "train": [
+    [
+      "orbit viewport",
+      "Navigation"
+    ],
+    [
+      "how to orbit viewport",
+      "Navigation"
+    ],
+    [
+      "please orbit viewport",
+      "Navigation"
+    ],
+    [
+      "blender orbit viewport",
+      "Navigation"
+    ],
+    [
+      "pan the view",
+      "Navigation"
+    ],
+    [
+      "how to pan the view",
+      "Navigation"
+    ],
+    [
+      "please pan the view",
+      "Navigation"
+    ],
+    [
+      "blender pan the view",
+      "Navigation"
+    ],
+    [
+      "zoom in the viewport",
+      "Navigation"
+    ],
+    [
+      "how to zoom in the viewport",
+      "Navigation"
+    ],
+    [
+      "please zoom in the viewport",
+      "Navigation"
+    ],
+    [
+      "blender zoom in the viewport",
+      "Navigation"
+    ],
+    [
+      "view navigation controls",
+      "Navigation"
+    ],
+    [
+      "how to view navigation controls",
+      "Navigation"
+    ],
+    [
+      "please view navigation controls",
+      "Navigation"
+    ],
+    [
+      "blender view navigation controls",
+      "Navigation"
+    ],
+    [
+      "viewport சுழற்றுவது எப்படி",
+      "Navigation"
+    ],
+    [
+      "how to viewport சுழற்றுவது எப்படி",
+      "Navigation"
+    ],
+    [
+      "please viewport சுழற்றுவது எப்படி",
+      "Navigation"
+    ],
+    [
+      "blender viewport சுழற்றுவது எப்படி",
+      "Navigation"
+    ],
+    [
+      "view zoom பண்ணு",
+      "Navigation"
+    ],
+    [
+      "how to view zoom பண்ணு",
+      "Navigation"
+    ],
+    [
+      "please view zoom பண்ணு",
+      "Navigation"
+    ],
+    [
+      "blender view zoom பண்ணு",
+      "Navigation"
+    ],
+    [
+      "add a cube",
+      "Add and transform mesh"
+    ],
+    [
+      "how to add a cube",
+      "Add and transform mesh"
+    ],
+    [
+      "please add a cube",
+      "Add and transform mesh"
+    ],
+    [
+      "blender add a cube",
+      "Add and transform mesh"
+    ],
+    [
+      "move object on x axis",
+      "Add and transform mesh"
+    ],
+    [
+      "how to move object on x axis",
+      "Add and transform mesh"
+    ],
+    [
+      "please move object on x axis",
+      "Add and transform mesh"
+    ],
+    [
+      "blender move object on x axis",
+      "Add and transform mesh"
+    ],
+    [
+      "scale a mesh",
+      "Add and transform mesh"
+    ],
+    [
+      "how to scale a mesh",
+      "Add and transform mesh"
+    ],
+    [
+      "please scale a mesh",
+      "Add and transform mesh"
+    ],
+    [
+      "blender scale a mesh",
+      "Add and transform mesh"
+    ],
+    [
+      "rotate the cube",
+      "Add and transform mesh"
+    ],
+    [
+      "how to rotate the cube",
+      "Add and transform mesh"
+    ],
+    [
+      "please rotate the cube",
+      "Add and transform mesh"
+    ],
+    [
+      "blender rotate the cube",
+      "Add and transform mesh"
+    ],
+    [
+      "cube சேர்க்க வேண்டும்",
+      "Add and transform mesh"
+    ],
+    [
+      "how to cube சேர்க்க வேண்டும்",
+      "Add and transform mesh"
+    ],
+    [
+      "please cube சேர்க்க வேண்டும்",
+      "Add and transform mesh"
+    ],
+    [
+      "blender cube சேர்க்க வேண்டும்",
+      "Add and transform mesh"
+    ],
+    [
+      "object நகர்த்து",
+      "Add and transform mesh"
+    ],
+    [
+      "how to object நகர்த்து",
+      "Add and transform mesh"
+    ],
+    [
+      "please object நகர்த்து",
+      "Add and transform mesh"
+    ],
+    [
+      "blender object நகர்த்து",
+      "Add and transform mesh"
+    ],
+    [
+      "extrude a face",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "how to extrude a face",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "please extrude a face",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "blender extrude a face",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "edit mesh vertices",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "how to edit mesh vertices",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "please edit mesh vertices",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "blender edit mesh vertices",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "extend selected face",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "how to extend selected face",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "please extend selected face",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "blender extend selected face",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "extrusion in edit mode",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "how to extrusion in edit mode",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "please extrusion in edit mode",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "blender extrusion in edit mode",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "face extrude பண்ணு",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "how to face extrude பண்ணு",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "please face extrude பண்ணு",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "blender face extrude பண்ணு",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "mesh vertices edit செய்ய",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "how to mesh vertices edit செய்ய",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "please mesh vertices edit செய்ய",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "blender mesh vertices edit செய்ய",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "insert loop cut",
+      "Loop cuts"
+    ],
+    [
+      "how to insert loop cut",
+      "Loop cuts"
+    ],
+    [
+      "please insert loop cut",
+      "Loop cuts"
+    ],
+    [
+      "blender insert loop cut",
+      "Loop cuts"
+    ],
+    [
+      "add edge loop",
+      "Loop cuts"
+    ],
+    [
+      "how to add edge loop",
+      "Loop cuts"
+    ],
+    [
+      "please add edge loop",
+      "Loop cuts"
+    ],
+    [
+      "blender add edge loop",
+      "Loop cuts"
+    ],
+    [
+      "control r loop cut",
+      "Loop cuts"
+    ],
+    [
+      "how to control r loop cut",
+      "Loop cuts"
+    ],
+    [
+      "please control r loop cut",
+      "Loop cuts"
+    ],
+    [
+      "blender control r loop cut",
+      "Loop cuts"
+    ],
+    [
+      "split mesh with loop cuts",
+      "Loop cuts"
+    ],
+    [
+      "how to split mesh with loop cuts",
+      "Loop cuts"
+    ],
+    [
+      "please split mesh with loop cuts",
+      "Loop cuts"
+    ],
+    [
+      "blender split mesh with loop cuts",
+      "Loop cuts"
+    ],
+    [
+      "loop cut போடுவது எப்படி",
+      "Loop cuts"
+    ],
+    [
+      "how to loop cut போடுவது எப்படி",
+      "Loop cuts"
+    ],
+    [
+      "please loop cut போடுவது எப்படி",
+      "Loop cuts"
+    ],
+    [
+      "blender loop cut போடுவது எப்படி",
+      "Loop cuts"
+    ],
+    [
+      "edge loop சேர்க்க",
+      "Loop cuts"
+    ],
+    [
+      "how to edge loop சேர்க்க",
+      "Loop cuts"
+    ],
+    [
+      "please edge loop சேர்க்க",
+      "Loop cuts"
+    ],
+    [
+      "blender edge loop சேர்க்க",
+      "Loop cuts"
+    ],
+    [
+      "bevel selected edges",
+      "Bevel edges"
+    ],
+    [
+      "how to bevel selected edges",
+      "Bevel edges"
+    ],
+    [
+      "please bevel selected edges",
+      "Bevel edges"
+    ],
+    [
+      "blender bevel selected edges",
+      "Bevel edges"
+    ],
+    [
+      "round the cube corners",
+      "Bevel edges"
+    ],
+    [
+      "how to round the cube corners",
+      "Bevel edges"
+    ],
+    [
+      "please round the cube corners",
+      "Bevel edges"
+    ],
+    [
+      "blender round the cube corners",
+      "Bevel edges"
+    ],
+    [
+      "chamfer edges",
+      "Bevel edges"
+    ],
+    [
+      "how to chamfer edges",
+      "Bevel edges"
+    ],
+    [
+      "please chamfer edges",
+      "Bevel edges"
+    ],
+    [
+      "blender chamfer edges",
+      "Bevel edges"
+    ],
+    [
+      "control b bevel",
+      "Bevel edges"
+    ],
+    [
+      "how to control b bevel",
+      "Bevel edges"
+    ],
+    [
+      "please control b bevel",
+      "Bevel edges"
+    ],
+    [
+      "blender control b bevel",
+      "Bevel edges"
+    ],
+    [
+      "bevel பண்ணு",
+      "Bevel edges"
+    ],
+    [
+      "how to bevel பண்ணு",
+      "Bevel edges"
+    ],
+    [
+      "please bevel பண்ணு",
+      "Bevel edges"
+    ],
+    [
+      "blender bevel பண்ணு",
+      "Bevel edges"
+    ],
+    [
+      "edge மூலை round செய்ய",
+      "Bevel edges"
+    ],
+    [
+      "how to edge மூலை round செய்ய",
+      "Bevel edges"
+    ],
+    [
+      "please edge மூலை round செய்ய",
+      "Bevel edges"
+    ],
+    [
+      "blender edge மூலை round செய்ய",
+      "Bevel edges"
+    ],
+    [
+      "add subdivision surface modifier",
+      "Modifiers / subdivision"
+    ],
+    [
+      "how to add subdivision surface modifier",
+      "Modifiers / subdivision"
+    ],
+    [
+      "please add subdivision surface modifier",
+      "Modifiers / subdivision"
+    ],
+    [
+      "blender add subdivision surface modifier",
+      "Modifiers / subdivision"
+    ],
+    [
+      "subdivide using modifier",
+      "Modifiers / subdivision"
+    ],
+    [
+      "how to subdivide using modifier",
+      "Modifiers / subdivision"
+    ],
+    [
+      "please subdivide using modifier",
+      "Modifiers / subdivision"
+    ],
+    [
+      "blender subdivide using modifier",
+      "Modifiers / subdivision"
+    ],
+    [
+      "smooth mesh with subdivision",
+      "Modifiers / subdivision"
+    ],
+    [
+      "how to smooth mesh with subdivision",
+      "Modifiers / subdivision"
+    ],
+    [
+      "please smooth mesh with subdivision",
+      "Modifiers / subdivision"
+    ],
+    [
+      "blender smooth mesh with subdivision",
+      "Modifiers / subdivision"
+    ],
+    [
+      "subsurf modifier settings",
+      "Modifiers / subdivision"
+    ],
+    [
+      "how to subsurf modifier settings",
+      "Modifiers / subdivision"
+    ],
+    [
+      "please subsurf modifier settings",
+      "Modifiers / subdivision"
+    ],
+    [
+      "blender subsurf modifier settings",
+      "Modifiers / subdivision"
+    ],
+    [
+      "subdivision modifier சேர்க்க",
+      "Modifiers / subdivision"
+    ],
+    [
+      "how to subdivision modifier சேர்க்க",
+      "Modifiers / subdivision"
+    ],
+    [
+      "please subdivision modifier சேர்க்க",
+      "Modifiers / subdivision"
+    ],
+    [
+      "blender subdivision modifier சேர்க்க",
+      "Modifiers / subdivision"
+    ],
+    [
+      "mesh smooth modifier வேண்டும்",
+      "Modifiers / subdivision"
+    ],
+    [
+      "how to mesh smooth modifier வேண்டும்",
+      "Modifiers / subdivision"
+    ],
+    [
+      "please mesh smooth modifier வேண்டும்",
+      "Modifiers / subdivision"
+    ],
+    [
+      "blender mesh smooth modifier வேண்டும்",
+      "Modifiers / subdivision"
+    ],
+    [
+      "add mirror modifier",
+      "Mirror modeling"
+    ],
+    [
+      "how to add mirror modifier",
+      "Mirror modeling"
+    ],
+    [
+      "please add mirror modifier",
+      "Mirror modeling"
+    ],
+    [
+      "blender add mirror modifier",
+      "Mirror modeling"
+    ],
+    [
+      "model symmetrical object",
+      "Mirror modeling"
+    ],
+    [
+      "how to model symmetrical object",
+      "Mirror modeling"
+    ],
+    [
+      "please model symmetrical object",
+      "Mirror modeling"
+    ],
+    [
+      "blender model symmetrical object",
+      "Mirror modeling"
+    ],
+    [
+      "mirror mesh on x axis",
+      "Mirror modeling"
+    ],
+    [
+      "how to mirror mesh on x axis",
+      "Mirror modeling"
+    ],
+    [
+      "please mirror mesh on x axis",
+      "Mirror modeling"
+    ],
+    [
+      "blender mirror mesh on x axis",
+      "Mirror modeling"
+    ],
+    [
+      "symmetry using mirror",
+      "Mirror modeling"
+    ],
+    [
+      "how to symmetry using mirror",
+      "Mirror modeling"
+    ],
+    [
+      "please symmetry using mirror",
+      "Mirror modeling"
+    ],
+    [
+      "blender symmetry using mirror",
+      "Mirror modeling"
+    ],
+    [
+      "mirror modifier சேர்க்க",
+      "Mirror modeling"
+    ],
+    [
+      "how to mirror modifier சேர்க்க",
+      "Mirror modeling"
+    ],
+    [
+      "please mirror modifier சேர்க்க",
+      "Mirror modeling"
+    ],
+    [
+      "blender mirror modifier சேர்க்க",
+      "Mirror modeling"
+    ],
+    [
+      "சமச்சீர் mirror model",
+      "Mirror modeling"
+    ],
+    [
+      "how to சமச்சீர் mirror model",
+      "Mirror modeling"
+    ],
+    [
+      "please சமச்சீர் mirror model",
+      "Mirror modeling"
+    ],
+    [
+      "blender சமச்சீர் mirror model",
+      "Mirror modeling"
+    ],
+    [
+      "change material color",
+      "Materials and color"
+    ],
+    [
+      "how to change material color",
+      "Materials and color"
+    ],
+    [
+      "please change material color",
+      "Materials and color"
+    ],
+    [
+      "blender change material color",
+      "Materials and color"
+    ],
+    [
+      "create a new material",
+      "Materials and color"
+    ],
+    [
+      "how to create a new material",
+      "Materials and color"
+    ],
+    [
+      "please create a new material",
+      "Materials and color"
+    ],
+    [
+      "blender create a new material",
+      "Materials and color"
+    ],
+    [
+      "set base color",
+      "Materials and color"
+    ],
+    [
+      "how to set base color",
+      "Materials and color"
+    ],
+    [
+      "please set base color",
+      "Materials and color"
+    ],
+    [
+      "blender set base color",
+      "Materials and color"
+    ],
+    [
+      "principled bsdf material",
+      "Materials and color"
+    ],
+    [
+      "how to principled bsdf material",
+      "Materials and color"
+    ],
+    [
+      "please principled bsdf material",
+      "Materials and color"
+    ],
+    [
+      "blender principled bsdf material",
+      "Materials and color"
+    ],
+    [
+      "material color மாற்று",
+      "Materials and color"
+    ],
+    [
+      "how to material color மாற்று",
+      "Materials and color"
+    ],
+    [
+      "please material color மாற்று",
+      "Materials and color"
+    ],
+    [
+      "blender material color மாற்று",
+      "Materials and color"
+    ],
+    [
+      "object நிறம் மாற்ற வேண்டும்",
+      "Materials and color"
+    ],
+    [
+      "how to object நிறம் மாற்ற வேண்டும்",
+      "Materials and color"
+    ],
+    [
+      "please object நிறம் மாற்ற வேண்டும்",
+      "Materials and color"
+    ],
+    [
+      "blender object நிறம் மாற்ற வேண்டும்",
+      "Materials and color"
+    ],
+    [
+      "unwrap uv",
+      "UV unwrapping"
+    ],
+    [
+      "how to unwrap uv",
+      "UV unwrapping"
+    ],
+    [
+      "please unwrap uv",
+      "UV unwrapping"
+    ],
+    [
+      "blender unwrap uv",
+      "UV unwrapping"
+    ],
+    [
+      "mark seams and unwrap",
+      "UV unwrapping"
+    ],
+    [
+      "how to mark seams and unwrap",
+      "UV unwrapping"
+    ],
+    [
+      "please mark seams and unwrap",
+      "UV unwrapping"
+    ],
+    [
+      "blender mark seams and unwrap",
+      "UV unwrapping"
+    ],
+    [
+      "open uv editor",
+      "UV unwrapping"
+    ],
+    [
+      "how to open uv editor",
+      "UV unwrapping"
+    ],
+    [
+      "please open uv editor",
+      "UV unwrapping"
+    ],
+    [
+      "blender open uv editor",
+      "UV unwrapping"
+    ],
+    [
+      "uv map the mesh",
+      "UV unwrapping"
+    ],
+    [
+      "how to uv map the mesh",
+      "UV unwrapping"
+    ],
+    [
+      "please uv map the mesh",
+      "UV unwrapping"
+    ],
+    [
+      "blender uv map the mesh",
+      "UV unwrapping"
+    ],
+    [
+      "uv unwrap செய்ய",
+      "UV unwrapping"
+    ],
+    [
+      "how to uv unwrap செய்ய",
+      "UV unwrapping"
+    ],
+    [
+      "please uv unwrap செய்ய",
+      "UV unwrapping"
+    ],
+    [
+      "blender uv unwrap செய்ய",
+      "UV unwrapping"
+    ],
+    [
+      "uv map seams போடு",
+      "UV unwrapping"
+    ],
+    [
+      "how to uv map seams போடு",
+      "UV unwrapping"
+    ],
+    [
+      "please uv map seams போடு",
+      "UV unwrapping"
+    ],
+    [
+      "blender uv map seams போடு",
+      "UV unwrapping"
+    ],
+    [
+      "paint texture on model",
+      "Texture painting"
+    ],
+    [
+      "how to paint texture on model",
+      "Texture painting"
+    ],
+    [
+      "please paint texture on model",
+      "Texture painting"
+    ],
+    [
+      "blender paint texture on model",
+      "Texture painting"
+    ],
+    [
+      "texture paint brush",
+      "Texture painting"
+    ],
+    [
+      "how to texture paint brush",
+      "Texture painting"
+    ],
+    [
+      "please texture paint brush",
+      "Texture painting"
+    ],
+    [
+      "blender texture paint brush",
+      "Texture painting"
+    ],
+    [
+      "create image texture paint slot",
+      "Texture painting"
+    ],
+    [
+      "how to create image texture paint slot",
+      "Texture painting"
+    ],
+    [
+      "please create image texture paint slot",
+      "Texture painting"
+    ],
+    [
+      "blender create image texture paint slot",
+      "Texture painting"
+    ],
+    [
+      "paint an image on mesh",
+      "Texture painting"
+    ],
+    [
+      "how to paint an image on mesh",
+      "Texture painting"
+    ],
+    [
+      "please paint an image on mesh",
+      "Texture painting"
+    ],
+    [
+      "blender paint an image on mesh",
+      "Texture painting"
+    ],
+    [
+      "texture paint பண்ணு",
+      "Texture painting"
+    ],
+    [
+      "how to texture paint பண்ணு",
+      "Texture painting"
+    ],
+    [
+      "please texture paint பண்ணு",
+      "Texture painting"
+    ],
+    [
+      "blender texture paint பண்ணு",
+      "Texture painting"
+    ],
+    [
+      "texture brush பயன்படுத்த",
+      "Texture painting"
+    ],
+    [
+      "how to texture brush பயன்படுத்த",
+      "Texture painting"
+    ],
+    [
+      "please texture brush பயன்படுத்த",
+      "Texture painting"
+    ],
+    [
+      "blender texture brush பயன்படுத்த",
+      "Texture painting"
+    ],
+    [
+      "sculpt a mesh",
+      "Sculpting"
+    ],
+    [
+      "how to sculpt a mesh",
+      "Sculpting"
+    ],
+    [
+      "please sculpt a mesh",
+      "Sculpting"
+    ],
+    [
+      "blender sculpt a mesh",
+      "Sculpting"
+    ],
+    [
+      "use sculpt brush",
+      "Sculpting"
+    ],
+    [
+      "how to use sculpt brush",
+      "Sculpting"
+    ],
+    [
+      "please use sculpt brush",
+      "Sculpting"
+    ],
+    [
+      "blender use sculpt brush",
+      "Sculpting"
+    ],
+    [
+      "sculpting mode",
+      "Sculpting"
+    ],
+    [
+      "how to sculpting mode",
+      "Sculpting"
+    ],
+    [
+      "please sculpting mode",
+      "Sculpting"
+    ],
+    [
+      "blender sculpting mode",
+      "Sculpting"
+    ],
+    [
+      "clay sculpt brush strength",
+      "Sculpting"
+    ],
+    [
+      "how to clay sculpt brush strength",
+      "Sculpting"
+    ],
+    [
+      "please clay sculpt brush strength",
+      "Sculpting"
+    ],
+    [
+      "blender clay sculpt brush strength",
+      "Sculpting"
+    ],
+    [
+      "sculpt பண்ணுவது எப்படி",
+      "Sculpting"
+    ],
+    [
+      "how to sculpt பண்ணுவது எப்படி",
+      "Sculpting"
+    ],
+    [
+      "please sculpt பண்ணுவது எப்படி",
+      "Sculpting"
+    ],
+    [
+      "blender sculpt பண்ணுவது எப்படி",
+      "Sculpting"
+    ],
+    [
+      "sculpt brush அளவு மாற்று",
+      "Sculpting"
+    ],
+    [
+      "how to sculpt brush அளவு மாற்று",
+      "Sculpting"
+    ],
+    [
+      "please sculpt brush அளவு மாற்று",
+      "Sculpting"
+    ],
+    [
+      "blender sculpt brush அளவு மாற்று",
+      "Sculpting"
+    ],
+    [
+      "create geometry nodes",
+      "Geometry nodes"
+    ],
+    [
+      "how to create geometry nodes",
+      "Geometry nodes"
+    ],
+    [
+      "please create geometry nodes",
+      "Geometry nodes"
+    ],
+    [
+      "blender create geometry nodes",
+      "Geometry nodes"
+    ],
+    [
+      "add transform geometry node",
+      "Geometry nodes"
+    ],
+    [
+      "how to add transform geometry node",
+      "Geometry nodes"
+    ],
+    [
+      "please add transform geometry node",
+      "Geometry nodes"
+    ],
+    [
+      "blender add transform geometry node",
+      "Geometry nodes"
+    ],
+    [
+      "geometry node group",
+      "Geometry nodes"
+    ],
+    [
+      "how to geometry node group",
+      "Geometry nodes"
+    ],
+    [
+      "please geometry node group",
+      "Geometry nodes"
+    ],
+    [
+      "blender geometry node group",
+      "Geometry nodes"
+    ],
+    [
+      "connect geometry nodes",
+      "Geometry nodes"
+    ],
+    [
+      "how to connect geometry nodes",
+      "Geometry nodes"
+    ],
+    [
+      "please connect geometry nodes",
+      "Geometry nodes"
+    ],
+    [
+      "blender connect geometry nodes",
+      "Geometry nodes"
+    ],
+    [
+      "geometry nodes சேர்க்க",
+      "Geometry nodes"
+    ],
+    [
+      "how to geometry nodes சேர்க்க",
+      "Geometry nodes"
+    ],
+    [
+      "please geometry nodes சேர்க்க",
+      "Geometry nodes"
+    ],
+    [
+      "blender geometry nodes சேர்க்க",
+      "Geometry nodes"
+    ],
+    [
+      "node group geometry உருவாக்க",
+      "Geometry nodes"
+    ],
+    [
+      "how to node group geometry உருவாக்க",
+      "Geometry nodes"
+    ],
+    [
+      "please node group geometry உருவாக்க",
+      "Geometry nodes"
+    ],
+    [
+      "blender node group geometry உருவாக்க",
+      "Geometry nodes"
+    ],
+    [
+      "add a camera",
+      "Camera setup"
+    ],
+    [
+      "how to add a camera",
+      "Camera setup"
+    ],
+    [
+      "please add a camera",
+      "Camera setup"
+    ],
+    [
+      "blender add a camera",
+      "Camera setup"
+    ],
+    [
+      "position active camera",
+      "Camera setup"
+    ],
+    [
+      "how to position active camera",
+      "Camera setup"
+    ],
+    [
+      "please position active camera",
+      "Camera setup"
+    ],
+    [
+      "blender position active camera",
+      "Camera setup"
+    ],
+    [
+      "camera view framing",
+      "Camera setup"
+    ],
+    [
+      "how to camera view framing",
+      "Camera setup"
+    ],
+    [
+      "please camera view framing",
+      "Camera setup"
+    ],
+    [
+      "blender camera view framing",
+      "Camera setup"
+    ],
+    [
+      "set active camera",
+      "Camera setup"
+    ],
+    [
+      "how to set active camera",
+      "Camera setup"
+    ],
+    [
+      "please set active camera",
+      "Camera setup"
+    ],
+    [
+      "blender set active camera",
+      "Camera setup"
+    ],
+    [
+      "camera சேர்க்க வேண்டும்",
+      "Camera setup"
+    ],
+    [
+      "how to camera சேர்க்க வேண்டும்",
+      "Camera setup"
+    ],
+    [
+      "please camera சேர்க்க வேண்டும்",
+      "Camera setup"
+    ],
+    [
+      "blender camera சேர்க்க வேண்டும்",
+      "Camera setup"
+    ],
+    [
+      "camera view பார்க்க",
+      "Camera setup"
+    ],
+    [
+      "how to camera view பார்க்க",
+      "Camera setup"
+    ],
+    [
+      "please camera view பார்க்க",
+      "Camera setup"
+    ],
+    [
+      "blender camera view பார்க்க",
+      "Camera setup"
+    ],
+    [
+      "add an area light",
+      "Lighting"
+    ],
+    [
+      "how to add an area light",
+      "Lighting"
+    ],
+    [
+      "please add an area light",
+      "Lighting"
+    ],
+    [
+      "blender add an area light",
+      "Lighting"
+    ],
+    [
+      "adjust light power",
+      "Lighting"
+    ],
+    [
+      "how to adjust light power",
+      "Lighting"
+    ],
+    [
+      "please adjust light power",
+      "Lighting"
+    ],
+    [
+      "blender adjust light power",
+      "Lighting"
+    ],
+    [
+      "light the scene",
+      "Lighting"
+    ],
+    [
+      "how to light the scene",
+      "Lighting"
+    ],
+    [
+      "please light the scene",
+      "Lighting"
+    ],
+    [
+      "blender light the scene",
+      "Lighting"
+    ],
+    [
+      "change lamp intensity",
+      "Lighting"
+    ],
+    [
+      "how to change lamp intensity",
+      "Lighting"
+    ],
+    [
+      "please change lamp intensity",
+      "Lighting"
+    ],
+    [
+      "blender change lamp intensity",
+      "Lighting"
+    ],
+    [
+      "light சேர்க்க வேண்டும்",
+      "Lighting"
+    ],
+    [
+      "how to light சேர்க்க வேண்டும்",
+      "Lighting"
+    ],
+    [
+      "please light சேர்க்க வேண்டும்",
+      "Lighting"
+    ],
+    [
+      "blender light சேர்க்க வேண்டும்",
+      "Lighting"
+    ],
+    [
+      "light power மாற்று",
+      "Lighting"
+    ],
+    [
+      "how to light power மாற்று",
+      "Lighting"
+    ],
+    [
+      "please light power மாற்று",
+      "Lighting"
+    ],
+    [
+      "blender light power மாற்று",
+      "Lighting"
+    ],
+    [
+      "render the scene",
+      "Rendering"
+    ],
+    [
+      "how to render the scene",
+      "Rendering"
+    ],
+    [
+      "please render the scene",
+      "Rendering"
+    ],
+    [
+      "blender render the scene",
+      "Rendering"
+    ],
+    [
+      "press f12 render",
+      "Rendering"
+    ],
+    [
+      "how to press f12 render",
+      "Rendering"
+    ],
+    [
+      "please press f12 render",
+      "Rendering"
+    ],
+    [
+      "blender press f12 render",
+      "Rendering"
+    ],
+    [
+      "render image output",
+      "Rendering"
+    ],
+    [
+      "how to render image output",
+      "Rendering"
+    ],
+    [
+      "please render image output",
+      "Rendering"
+    ],
+    [
+      "blender render image output",
+      "Rendering"
+    ],
+    [
+      "render engine settings",
+      "Rendering"
+    ],
+    [
+      "how to render engine settings",
+      "Rendering"
+    ],
+    [
+      "please render engine settings",
+      "Rendering"
+    ],
+    [
+      "blender render engine settings",
+      "Rendering"
+    ],
+    [
+      "render பண்ணு",
+      "Rendering"
+    ],
+    [
+      "how to render பண்ணு",
+      "Rendering"
+    ],
+    [
+      "please render பண்ணு",
+      "Rendering"
+    ],
+    [
+      "blender render பண்ணு",
+      "Rendering"
+    ],
+    [
+      "render image சேமிக்க",
+      "Rendering"
+    ],
+    [
+      "how to render image சேமிக்க",
+      "Rendering"
+    ],
+    [
+      "please render image சேமிக்க",
+      "Rendering"
+    ],
+    [
+      "blender render image சேமிக்க",
+      "Rendering"
+    ],
+    [
+      "insert animation keyframe",
+      "Keyframe animation"
+    ],
+    [
+      "how to insert animation keyframe",
+      "Keyframe animation"
+    ],
+    [
+      "please insert animation keyframe",
+      "Keyframe animation"
+    ],
+    [
+      "blender insert animation keyframe",
+      "Keyframe animation"
+    ],
+    [
+      "animate object movement",
+      "Keyframe animation"
+    ],
+    [
+      "how to animate object movement",
+      "Keyframe animation"
+    ],
+    [
+      "please animate object movement",
+      "Keyframe animation"
+    ],
+    [
+      "blender animate object movement",
+      "Keyframe animation"
+    ],
+    [
+      "set timeline keyframes",
+      "Keyframe animation"
+    ],
+    [
+      "how to set timeline keyframes",
+      "Keyframe animation"
+    ],
+    [
+      "please set timeline keyframes",
+      "Keyframe animation"
+    ],
+    [
+      "blender set timeline keyframes",
+      "Keyframe animation"
+    ],
+    [
+      "play keyframe animation",
+      "Keyframe animation"
+    ],
+    [
+      "how to play keyframe animation",
+      "Keyframe animation"
+    ],
+    [
+      "please play keyframe animation",
+      "Keyframe animation"
+    ],
+    [
+      "blender play keyframe animation",
+      "Keyframe animation"
+    ],
+    [
+      "animation keyframe போடு",
+      "Keyframe animation"
+    ],
+    [
+      "how to animation keyframe போடு",
+      "Keyframe animation"
+    ],
+    [
+      "please animation keyframe போடு",
+      "Keyframe animation"
+    ],
+    [
+      "blender animation keyframe போடு",
+      "Keyframe animation"
+    ],
+    [
+      "timeline animation செய்ய",
+      "Keyframe animation"
+    ],
+    [
+      "how to timeline animation செய்ய",
+      "Keyframe animation"
+    ],
+    [
+      "please timeline animation செய்ய",
+      "Keyframe animation"
+    ],
+    [
+      "blender timeline animation செய்ய",
+      "Keyframe animation"
+    ],
+    [
+      "rig a character",
+      "Armature / rigging"
+    ],
+    [
+      "how to rig a character",
+      "Armature / rigging"
+    ],
+    [
+      "please rig a character",
+      "Armature / rigging"
+    ],
+    [
+      "blender rig a character",
+      "Armature / rigging"
+    ],
+    [
+      "add armature bones",
+      "Armature / rigging"
+    ],
+    [
+      "how to add armature bones",
+      "Armature / rigging"
+    ],
+    [
+      "please add armature bones",
+      "Armature / rigging"
+    ],
+    [
+      "blender add armature bones",
+      "Armature / rigging"
+    ],
+    [
+      "parent mesh automatic weights",
+      "Armature / rigging"
+    ],
+    [
+      "how to parent mesh automatic weights",
+      "Armature / rigging"
+    ],
+    [
+      "please parent mesh automatic weights",
+      "Armature / rigging"
+    ],
+    [
+      "blender parent mesh automatic weights",
+      "Armature / rigging"
+    ],
+    [
+      "pose mode bones",
+      "Armature / rigging"
+    ],
+    [
+      "how to pose mode bones",
+      "Armature / rigging"
+    ],
+    [
+      "please pose mode bones",
+      "Armature / rigging"
+    ],
+    [
+      "blender pose mode bones",
+      "Armature / rigging"
+    ],
+    [
+      "armature சேர்க்க",
+      "Armature / rigging"
+    ],
+    [
+      "how to armature சேர்க்க",
+      "Armature / rigging"
+    ],
+    [
+      "please armature சேர்க்க",
+      "Armature / rigging"
+    ],
+    [
+      "blender armature சேர்க்க",
+      "Armature / rigging"
+    ],
+    [
+      "rigging செய்ய வேண்டும்",
+      "Armature / rigging"
+    ],
+    [
+      "how to rigging செய்ய வேண்டும்",
+      "Armature / rigging"
+    ],
+    [
+      "please rigging செய்ய வேண்டும்",
+      "Armature / rigging"
+    ],
+    [
+      "blender rigging செய்ய வேண்டும்",
+      "Armature / rigging"
+    ],
+    [
+      "add rigid body physics",
+      "Physics / rigid body"
+    ],
+    [
+      "how to add rigid body physics",
+      "Physics / rigid body"
+    ],
+    [
+      "please add rigid body physics",
+      "Physics / rigid body"
+    ],
+    [
+      "blender add rigid body physics",
+      "Physics / rigid body"
+    ],
+    [
+      "simulate falling objects",
+      "Physics / rigid body"
+    ],
+    [
+      "how to simulate falling objects",
+      "Physics / rigid body"
+    ],
+    [
+      "please simulate falling objects",
+      "Physics / rigid body"
+    ],
+    [
+      "blender simulate falling objects",
+      "Physics / rigid body"
+    ],
+    [
+      "active passive rigid body",
+      "Physics / rigid body"
+    ],
+    [
+      "how to active passive rigid body",
+      "Physics / rigid body"
+    ],
+    [
+      "please active passive rigid body",
+      "Physics / rigid body"
+    ],
+    [
+      "blender active passive rigid body",
+      "Physics / rigid body"
+    ],
+    [
+      "physics collision simulation",
+      "Physics / rigid body"
+    ],
+    [
+      "how to physics collision simulation",
+      "Physics / rigid body"
+    ],
+    [
+      "please physics collision simulation",
+      "Physics / rigid body"
+    ],
+    [
+      "blender physics collision simulation",
+      "Physics / rigid body"
+    ],
+    [
+      "rigid body சேர்க்க",
+      "Physics / rigid body"
+    ],
+    [
+      "how to rigid body சேர்க்க",
+      "Physics / rigid body"
+    ],
+    [
+      "please rigid body சேர்க்க",
+      "Physics / rigid body"
+    ],
+    [
+      "blender rigid body சேர்க்க",
+      "Physics / rigid body"
+    ],
+    [
+      "physics simulation பண்ணு",
+      "Physics / rigid body"
+    ],
+    [
+      "how to physics simulation பண்ணு",
+      "Physics / rigid body"
+    ],
+    [
+      "please physics simulation பண்ணு",
+      "Physics / rigid body"
+    ],
+    [
+      "blender physics simulation பண்ணு",
+      "Physics / rigid body"
+    ],
+    [
+      "open compositor",
+      "Compositing"
+    ],
+    [
+      "how to open compositor",
+      "Compositing"
+    ],
+    [
+      "please open compositor",
+      "Compositing"
+    ],
+    [
+      "blender open compositor",
+      "Compositing"
+    ],
+    [
+      "composite render nodes",
+      "Compositing"
+    ],
+    [
+      "how to composite render nodes",
+      "Compositing"
+    ],
+    [
+      "please composite render nodes",
+      "Compositing"
+    ],
+    [
+      "blender composite render nodes",
+      "Compositing"
+    ],
+    [
+      "connect render layers to composite",
+      "Compositing"
+    ],
+    [
+      "how to connect render layers to composite",
+      "Compositing"
+    ],
+    [
+      "please connect render layers to composite",
+      "Compositing"
+    ],
+    [
+      "blender connect render layers to composite",
+      "Compositing"
+    ],
+    [
+      "image processing compositor",
+      "Compositing"
+    ],
+    [
+      "how to image processing compositor",
+      "Compositing"
+    ],
+    [
+      "please image processing compositor",
+      "Compositing"
+    ],
+    [
+      "blender image processing compositor",
+      "Compositing"
+    ],
+    [
+      "compositing nodes சேர்க்க",
+      "Compositing"
+    ],
+    [
+      "how to compositing nodes சேர்க்க",
+      "Compositing"
+    ],
+    [
+      "please compositing nodes சேர்க்க",
+      "Compositing"
+    ],
+    [
+      "blender compositing nodes சேர்க்க",
+      "Compositing"
+    ],
+    [
+      "compositor பயன்படுத்த",
+      "Compositing"
+    ],
+    [
+      "how to compositor பயன்படுத்த",
+      "Compositing"
+    ],
+    [
+      "please compositor பயன்படுத்த",
+      "Compositing"
+    ],
+    [
+      "blender compositor பயன்படுத்த",
+      "Compositing"
+    ],
+    [
+      "edit video strips",
+      "Video editing"
+    ],
+    [
+      "how to edit video strips",
+      "Video editing"
+    ],
+    [
+      "please edit video strips",
+      "Video editing"
+    ],
+    [
+      "blender edit video strips",
+      "Video editing"
+    ],
+    [
+      "cut movie in video editor",
+      "Video editing"
+    ],
+    [
+      "how to cut movie in video editor",
+      "Video editing"
+    ],
+    [
+      "please cut movie in video editor",
+      "Video editing"
+    ],
+    [
+      "blender cut movie in video editor",
+      "Video editing"
+    ],
+    [
+      "split video at playhead",
+      "Video editing"
+    ],
+    [
+      "how to split video at playhead",
+      "Video editing"
+    ],
+    [
+      "please split video at playhead",
+      "Video editing"
+    ],
+    [
+      "blender split video at playhead",
+      "Video editing"
+    ],
+    [
+      "video sequence editor",
+      "Video editing"
+    ],
+    [
+      "how to video sequence editor",
+      "Video editing"
+    ],
+    [
+      "please video sequence editor",
+      "Video editing"
+    ],
+    [
+      "blender video sequence editor",
+      "Video editing"
+    ],
+    [
+      "video cut பண்ணு",
+      "Video editing"
+    ],
+    [
+      "how to video cut பண்ணு",
+      "Video editing"
+    ],
+    [
+      "please video cut பண்ணு",
+      "Video editing"
+    ],
+    [
+      "blender video cut பண்ணு",
+      "Video editing"
+    ],
+    [
+      "video editing செய்ய",
+      "Video editing"
+    ],
+    [
+      "how to video editing செய்ய",
+      "Video editing"
+    ],
+    [
+      "please video editing செய்ய",
+      "Video editing"
+    ],
+    [
+      "blender video editing செய்ய",
+      "Video editing"
+    ],
+    [
+      "export as glb",
+      "Export GLB / FBX"
+    ],
+    [
+      "how to export as glb",
+      "Export GLB / FBX"
+    ],
+    [
+      "please export as glb",
+      "Export GLB / FBX"
+    ],
+    [
+      "blender export as glb",
+      "Export GLB / FBX"
+    ],
+    [
+      "export fbx model",
+      "Export GLB / FBX"
+    ],
+    [
+      "how to export fbx model",
+      "Export GLB / FBX"
+    ],
+    [
+      "please export fbx model",
+      "Export GLB / FBX"
+    ],
+    [
+      "blender export fbx model",
+      "Export GLB / FBX"
+    ],
+    [
+      "save gltf asset",
+      "Export GLB / FBX"
+    ],
+    [
+      "how to save gltf asset",
+      "Export GLB / FBX"
+    ],
+    [
+      "please save gltf asset",
+      "Export GLB / FBX"
+    ],
+    [
+      "blender save gltf asset",
+      "Export GLB / FBX"
+    ],
+    [
+      "export mesh for unity",
+      "Export GLB / FBX"
+    ],
+    [
+      "how to export mesh for unity",
+      "Export GLB / FBX"
+    ],
+    [
+      "please export mesh for unity",
+      "Export GLB / FBX"
+    ],
+    [
+      "blender export mesh for unity",
+      "Export GLB / FBX"
+    ],
+    [
+      "glb export பண்ணு",
+      "Export GLB / FBX"
+    ],
+    [
+      "how to glb export பண்ணு",
+      "Export GLB / FBX"
+    ],
+    [
+      "please glb export பண்ணு",
+      "Export GLB / FBX"
+    ],
+    [
+      "blender glb export பண்ணு",
+      "Export GLB / FBX"
+    ],
+    [
+      "fbx file export செய்ய",
+      "Export GLB / FBX"
+    ],
+    [
+      "how to fbx file export செய்ய",
+      "Export GLB / FBX"
+    ],
+    [
+      "please fbx file export செய்ய",
+      "Export GLB / FBX"
+    ],
+    [
+      "blender fbx file export செய்ய",
+      "Export GLB / FBX"
+    ],
+    [
+      "cannot find my object",
+      "Troubleshoot missing object"
+    ],
+    [
+      "how to cannot find my object",
+      "Troubleshoot missing object"
+    ],
+    [
+      "please cannot find my object",
+      "Troubleshoot missing object"
+    ],
+    [
+      "blender cannot find my object",
+      "Troubleshoot missing object"
+    ],
+    [
+      "object disappeared from viewport",
+      "Troubleshoot missing object"
+    ],
+    [
+      "how to object disappeared from viewport",
+      "Troubleshoot missing object"
+    ],
+    [
+      "please object disappeared from viewport",
+      "Troubleshoot missing object"
+    ],
+    [
+      "blender object disappeared from viewport",
+      "Troubleshoot missing object"
+    ],
+    [
+      "mesh is hidden",
+      "Troubleshoot missing object"
+    ],
+    [
+      "how to mesh is hidden",
+      "Troubleshoot missing object"
+    ],
+    [
+      "please mesh is hidden",
+      "Troubleshoot missing object"
+    ],
+    [
+      "blender mesh is hidden",
+      "Troubleshoot missing object"
+    ],
+    [
+      "missing object outliner",
+      "Troubleshoot missing object"
+    ],
+    [
+      "how to missing object outliner",
+      "Troubleshoot missing object"
+    ],
+    [
+      "please missing object outliner",
+      "Troubleshoot missing object"
+    ],
+    [
+      "blender missing object outliner",
+      "Troubleshoot missing object"
+    ],
+    [
+      "object காணவில்லை",
+      "Troubleshoot missing object"
+    ],
+    [
+      "how to object காணவில்லை",
+      "Troubleshoot missing object"
+    ],
+    [
+      "please object காணவில்லை",
+      "Troubleshoot missing object"
+    ],
+    [
+      "blender object காணவில்லை",
+      "Troubleshoot missing object"
+    ],
+    [
+      "object hide ஆகிவிட்டது",
+      "Troubleshoot missing object"
+    ],
+    [
+      "how to object hide ஆகிவிட்டது",
+      "Troubleshoot missing object"
+    ],
+    [
+      "please object hide ஆகிவிட்டது",
+      "Troubleshoot missing object"
+    ],
+    [
+      "blender object hide ஆகிவிட்டது",
+      "Troubleshoot missing object"
+    ],
+    [
+      "save document as pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "how to save document as pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "please save document as pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "help me save document as pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "convert word to pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "how to convert word to pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "please convert word to pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "help me convert word to pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "export document pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "how to export document pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "please export document pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "help me export document pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "print to pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "how to print to pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "please print to pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "help me print to pdf",
+      "Desktop: PDF"
+    ],
+    [
+      "pdf ஆக மாற்று",
+      "Desktop: PDF"
+    ],
+    [
+      "how to pdf ஆக மாற்று",
+      "Desktop: PDF"
+    ],
+    [
+      "please pdf ஆக மாற்று",
+      "Desktop: PDF"
+    ],
+    [
+      "help me pdf ஆக மாற்று",
+      "Desktop: PDF"
+    ],
+    [
+      "document pdf save பண்ணு",
+      "Desktop: PDF"
+    ],
+    [
+      "how to document pdf save பண்ணு",
+      "Desktop: PDF"
+    ],
+    [
+      "please document pdf save பண்ணு",
+      "Desktop: PDF"
+    ],
+    [
+      "help me document pdf save பண்ணு",
+      "Desktop: PDF"
+    ],
+    [
+      "print this document",
+      "Desktop: Print"
+    ],
+    [
+      "how to print this document",
+      "Desktop: Print"
+    ],
+    [
+      "please print this document",
+      "Desktop: Print"
+    ],
+    [
+      "help me print this document",
+      "Desktop: Print"
+    ],
+    [
+      "open print dialog",
+      "Desktop: Print"
+    ],
+    [
+      "how to open print dialog",
+      "Desktop: Print"
+    ],
+    [
+      "please open print dialog",
+      "Desktop: Print"
+    ],
+    [
+      "help me open print dialog",
+      "Desktop: Print"
+    ],
+    [
+      "send document to printer",
+      "Desktop: Print"
+    ],
+    [
+      "how to send document to printer",
+      "Desktop: Print"
+    ],
+    [
+      "please send document to printer",
+      "Desktop: Print"
+    ],
+    [
+      "help me send document to printer",
+      "Desktop: Print"
+    ],
+    [
+      "print a page",
+      "Desktop: Print"
+    ],
+    [
+      "how to print a page",
+      "Desktop: Print"
+    ],
+    [
+      "please print a page",
+      "Desktop: Print"
+    ],
+    [
+      "help me print a page",
+      "Desktop: Print"
+    ],
+    [
+      "print எடுக்க வேண்டும்",
+      "Desktop: Print"
+    ],
+    [
+      "how to print எடுக்க வேண்டும்",
+      "Desktop: Print"
+    ],
+    [
+      "please print எடுக்க வேண்டும்",
+      "Desktop: Print"
+    ],
+    [
+      "help me print எடுக்க வேண்டும்",
+      "Desktop: Print"
+    ],
+    [
+      "printer மூலம் print பண்ணு",
+      "Desktop: Print"
+    ],
+    [
+      "how to printer மூலம் print பண்ணு",
+      "Desktop: Print"
+    ],
+    [
+      "please printer மூலம் print பண்ணு",
+      "Desktop: Print"
+    ],
+    [
+      "help me printer மூலம் print பண்ணு",
+      "Desktop: Print"
+    ],
+    [
+      "save this file",
+      "Desktop: Save"
+    ],
+    [
+      "how to save this file",
+      "Desktop: Save"
+    ],
+    [
+      "please save this file",
+      "Desktop: Save"
+    ],
+    [
+      "help me save this file",
+      "Desktop: Save"
+    ],
+    [
+      "save current document",
+      "Desktop: Save"
+    ],
+    [
+      "how to save current document",
+      "Desktop: Save"
+    ],
+    [
+      "please save current document",
+      "Desktop: Save"
+    ],
+    [
+      "help me save current document",
+      "Desktop: Save"
+    ],
+    [
+      "save changes to file",
+      "Desktop: Save"
+    ],
+    [
+      "how to save changes to file",
+      "Desktop: Save"
+    ],
+    [
+      "please save changes to file",
+      "Desktop: Save"
+    ],
+    [
+      "help me save changes to file",
+      "Desktop: Save"
+    ],
+    [
+      "save project file",
+      "Desktop: Save"
+    ],
+    [
+      "how to save project file",
+      "Desktop: Save"
+    ],
+    [
+      "please save project file",
+      "Desktop: Save"
+    ],
+    [
+      "help me save project file",
+      "Desktop: Save"
+    ],
+    [
+      "file சேமிக்க வேண்டும்",
+      "Desktop: Save"
+    ],
+    [
+      "how to file சேமிக்க வேண்டும்",
+      "Desktop: Save"
+    ],
+    [
+      "please file சேமிக்க வேண்டும்",
+      "Desktop: Save"
+    ],
+    [
+      "help me file சேமிக்க வேண்டும்",
+      "Desktop: Save"
+    ],
+    [
+      "document save பண்ணு",
+      "Desktop: Save"
+    ],
+    [
+      "how to document save பண்ணு",
+      "Desktop: Save"
+    ],
+    [
+      "please document save பண்ணு",
+      "Desktop: Save"
+    ],
+    [
+      "help me document save பண்ணு",
+      "Desktop: Save"
+    ],
+    [
+      "open a file",
+      "Desktop: Open"
+    ],
+    [
+      "how to open a file",
+      "Desktop: Open"
+    ],
+    [
+      "please open a file",
+      "Desktop: Open"
+    ],
+    [
+      "help me open a file",
+      "Desktop: Open"
+    ],
+    [
+      "open existing document",
+      "Desktop: Open"
+    ],
+    [
+      "how to open existing document",
+      "Desktop: Open"
+    ],
+    [
+      "please open existing document",
+      "Desktop: Open"
+    ],
+    [
+      "help me open existing document",
+      "Desktop: Open"
+    ],
+    [
+      "load a project file",
+      "Desktop: Open"
+    ],
+    [
+      "how to load a project file",
+      "Desktop: Open"
+    ],
+    [
+      "please load a project file",
+      "Desktop: Open"
+    ],
+    [
+      "help me load a project file",
+      "Desktop: Open"
+    ],
+    [
+      "browse for file",
+      "Desktop: Open"
+    ],
+    [
+      "how to browse for file",
+      "Desktop: Open"
+    ],
+    [
+      "please browse for file",
+      "Desktop: Open"
+    ],
+    [
+      "help me browse for file",
+      "Desktop: Open"
+    ],
+    [
+      "file திறக்க வேண்டும்",
+      "Desktop: Open"
+    ],
+    [
+      "how to file திறக்க வேண்டும்",
+      "Desktop: Open"
+    ],
+    [
+      "please file திறக்க வேண்டும்",
+      "Desktop: Open"
+    ],
+    [
+      "help me file திறக்க வேண்டும்",
+      "Desktop: Open"
+    ],
+    [
+      "document open பண்ணு",
+      "Desktop: Open"
+    ],
+    [
+      "how to document open பண்ணு",
+      "Desktop: Open"
+    ],
+    [
+      "please document open பண்ணு",
+      "Desktop: Open"
+    ],
+    [
+      "help me document open பண்ணு",
+      "Desktop: Open"
+    ],
+    [
+      "find text in document",
+      "Desktop: Find"
+    ],
+    [
+      "how to find text in document",
+      "Desktop: Find"
+    ],
+    [
+      "please find text in document",
+      "Desktop: Find"
+    ],
+    [
+      "help me find text in document",
+      "Desktop: Find"
+    ],
+    [
+      "search this page",
+      "Desktop: Find"
+    ],
+    [
+      "how to search this page",
+      "Desktop: Find"
+    ],
+    [
+      "please search this page",
+      "Desktop: Find"
+    ],
+    [
+      "help me search this page",
+      "Desktop: Find"
+    ],
+    [
+      "find a word",
+      "Desktop: Find"
+    ],
+    [
+      "how to find a word",
+      "Desktop: Find"
+    ],
+    [
+      "please find a word",
+      "Desktop: Find"
+    ],
+    [
+      "help me find a word",
+      "Desktop: Find"
+    ],
+    [
+      "search within document",
+      "Desktop: Find"
+    ],
+    [
+      "how to search within document",
+      "Desktop: Find"
+    ],
+    [
+      "please search within document",
+      "Desktop: Find"
+    ],
+    [
+      "help me search within document",
+      "Desktop: Find"
+    ],
+    [
+      "word தேட வேண்டும்",
+      "Desktop: Find"
+    ],
+    [
+      "how to word தேட வேண்டும்",
+      "Desktop: Find"
+    ],
+    [
+      "please word தேட வேண்டும்",
+      "Desktop: Find"
+    ],
+    [
+      "help me word தேட வேண்டும்",
+      "Desktop: Find"
+    ],
+    [
+      "text search பண்ணு",
+      "Desktop: Find"
+    ],
+    [
+      "how to text search பண்ணு",
+      "Desktop: Find"
+    ],
+    [
+      "please text search பண்ணு",
+      "Desktop: Find"
+    ],
+    [
+      "help me text search பண்ணு",
+      "Desktop: Find"
+    ]
+  ],
+  "test": [
+    [
+      "how to rotate the view",
+      "Navigation"
+    ],
+    [
+      "viewport நகர்த்த வேண்டும்",
+      "Navigation"
+    ],
+    [
+      "create a sphere",
+      "Add and transform mesh"
+    ],
+    [
+      "பொருளை பெரிதாக்குவது எப்படி",
+      "Add and transform mesh"
+    ],
+    [
+      "pull out a face using extrude",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "முகப்பை நீட்டிக்க வேண்டும் extrude",
+      "Edit mesh / extrusion"
+    ],
+    [
+      "make several loop cuts",
+      "Loop cuts"
+    ],
+    [
+      "mesh loop cut வேண்டும்",
+      "Loop cuts"
+    ],
+    [
+      "smooth sharp corners with bevel",
+      "Bevel edges"
+    ],
+    [
+      "மூலைகளை bevel செய்ய வேண்டும்",
+      "Bevel edges"
+    ],
+    [
+      "set subdivision levels",
+      "Modifiers / subdivision"
+    ],
+    [
+      "subdivision வைத்து smooth பண்ணு",
+      "Modifiers / subdivision"
+    ],
+    [
+      "make a symmetrical mesh",
+      "Mirror modeling"
+    ],
+    [
+      "mirror மூலம் இரு பக்கம் model",
+      "Mirror modeling"
+    ],
+    [
+      "give the object a red material",
+      "Materials and color"
+    ],
+    [
+      "material நிறம் கொடுக்க",
+      "Materials and color"
+    ],
+    [
+      "create uv coordinates",
+      "UV unwrapping"
+    ],
+    [
+      "uv seam வைத்து unwrap பண்ணு",
+      "UV unwrapping"
+    ],
+    [
+      "paint directly on a texture",
+      "Texture painting"
+    ],
+    [
+      "texture மீது paint செய்ய வேண்டும்",
+      "Texture painting"
+    ],
+    [
+      "switch to sculpt mode",
+      "Sculpting"
+    ],
+    [
+      "sculpt brush வேண்டும்",
+      "Sculpting"
+    ],
+    [
+      "use geometry node editor",
+      "Geometry nodes"
+    ],
+    [
+      "geometry nodes group வேண்டும்",
+      "Geometry nodes"
+    ],
+    [
+      "frame subject with camera",
+      "Camera setup"
+    ],
+    [
+      "camera position மாற்று",
+      "Camera setup"
+    ],
+    [
+      "set up scene lighting",
+      "Lighting"
+    ],
+    [
+      "area light அமைக்க",
+      "Lighting"
+    ],
+    [
+      "save a rendered image",
+      "Rendering"
+    ],
+    [
+      "render resolution மாற்று",
+      "Rendering"
+    ],
+    [
+      "animate with two keyframes",
+      "Keyframe animation"
+    ],
+    [
+      "keyframe வைத்து நகர்த்து",
+      "Keyframe animation"
+    ],
+    [
+      "bind mesh to skeleton",
+      "Armature / rigging"
+    ],
+    [
+      "bone வைத்து rig செய்ய",
+      "Armature / rigging"
+    ],
+    [
+      "make objects fall with rigid body",
+      "Physics / rigid body"
+    ],
+    [
+      "rigid body physics வேண்டும்",
+      "Physics / rigid body"
+    ],
+    [
+      "edit render using compositor",
+      "Compositing"
+    ],
+    [
+      "compositing செய்ய வேண்டும்",
+      "Compositing"
+    ],
+    [
+      "trim movie strip",
+      "Video editing"
+    ],
+    [
+      "video strip split செய்ய",
+      "Video editing"
+    ],
+    [
+      "export model to gltf",
+      "Export GLB / FBX"
+    ],
+    [
+      "fbx format வேண்டும்",
+      "Export GLB / FBX"
+    ],
+    [
+      "my cube is invisible",
+      "Troubleshoot missing object"
+    ],
+    [
+      "காணாமல் போன object தேடு",
+      "Troubleshoot missing object"
+    ],
+    [
+      "make a pdf from word",
+      "Desktop: PDF"
+    ],
+    [
+      "pdf format சேமிக்க",
+      "Desktop: PDF"
+    ],
+    [
+      "print my file",
+      "Desktop: Print"
+    ],
+    [
+      "paper print செய்ய",
+      "Desktop: Print"
+    ],
+    [
+      "save my work",
+      "Desktop: Save"
+    ],
+    [
+      "file save செய்ய",
+      "Desktop: Save"
+    ],
+    [
+      "open saved file",
+      "Desktop: Open"
+    ],
+    [
+      "file open செய்ய",
+      "Desktop: Open"
+    ],
+    [
+      "locate a word on page",
+      "Desktop: Find"
+    ],
+    [
+      "document text தேடு",
+      "Desktop: Find"
+    ]
+  ],
+  "unknown_test": [
+    "what is the weather tomorrow",
+    "tell me a joke",
+    "cook rice",
+    "buy groceries",
+    "who won the match",
+    "write a love poem",
+    "இன்று என்ன சாப்பிடலாம்",
+    "வானிலை எப்படி",
+    "calculate my tax",
+    "explain quantum mechanics",
+    "book a train ticket",
+    "recommend a movie"
+  ]
+}
