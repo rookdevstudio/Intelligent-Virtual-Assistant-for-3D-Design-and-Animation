@@ -1,0 +1,110 @@
+3D Model Library  |  ROOK VISION AI
+
+எந்த மாடலுக்கும் 3D Model Library அல்லது Plan 3D model → Guide me in Blender தேர்வு செய்யவும்.
+வழிகாட்டியில் 15 விநாடிகள் செயல்படாவிட்டால் மஞ்சள் cursor அடுத்த button, shortcut அல்லது அளவைக் காட்டும். உடனே பார்க்க Show me அழுத்தவும்.
+Live Workspace அல்லது Cursor controls-ல் Show in Blender அழுத்தினால் Blender வழிகாட்டியில் cursor தெரியும்.
+பச்சை button-ன் பெயரைப் பார்த்து அழுத்தவும். Step details வழிமுறைகளைக் காட்டும். Add part, Set dimensions போன்றவை காட்சியில் மாற்றம் செய்யும்.
+மாற்றம் தானாக நடக்காது. கையால் செய்யும் படிகளில் காட்டிய மதிப்பை Blender-ல் கொடுத்து சரிபார்க்கவும்.
+
+Auto Next காட்டும்போது Blender-ல் சொல்லிய படியை முடித்ததும் அடுத்த படி தானாக வரும். Back அழுத்தினால் தானாக நகர்வது நிற்கும். மீண்டும் தொடர Next அழுத்தவும்.
+
+காபி ஊற்றும் காட்சியைப் பார்க்க Start_Blender_Offline.bat திறந்து 3D Model Library → Coffee Pour தேர்வு செய்யவும்.
+Coffee Pour → Learn step by step பகுதியில் 35 படிகளையும் மதிப்புகளையும் பார்க்கலாம்.
+Blender-ல் ROOK → 3D Model Library → Coffee Pour • Guided practice தேர்வு செய்யவும். பயிற்சிக்குத் தனிக் காட்சியில் தயார் செய்த பாகங்களும் அசைவுகளும் இருக்கும்.
+பயிற்சிப் பெட்டியில் Use மதிப்பை அழுத்தி Apply + Next கொடுக்கவும். மதிப்பை மாற்ற வேண்டுமெனில் Use அழுத்தியபின் டைப் செய்து Enter அழுத்தவும்.
+15 விநாடிகள் செயல் இல்லையெனில் மஞ்சள் cursor எங்கே அழுத்த வேண்டும் என்று காட்டும். உடனே பார்க்க Show me அழுத்தவும். Esc பழைய காட்சிக்குத் திரும்பும்.
+First drop அல்லது Last drop அழுத்தினால் அந்தத் துளியை நிறுத்திப் பார்க்கலாம். Play அழுத்தினால் அங்கிருந்து தொடரும்.
+Blender-ல் ROOK → 3D Model Library → Coffee Pour தேர்வு செய்தால் தனிக் காட்சியில் திறக்கும்.
+ROOK_Coffee_Pour.blend நேரடியாகத் திறந்தால் Shift + Left Arrow அழுத்தி முதல் frame-க்கு வந்து Space அழுத்தவும். F12 அழுத்தினால் அந்த frame render ஆகும்.
+நிறமில்லாத ஐந்து மாடல்களுக்கு Simple Mode தேர்வு செய்யவும். Blender-ல் Add model அல்லது Add animated தேர்வு செய்து மாடலைச் சேர்க்கலாம்.
+பழைய ஐந்து வண்ண மாடல்களைப் பார்க்க Detailed தேர்வு செய்யவும்.
+
+Start_Blender_Offline.bat திறக்கவும். Browser-ல் 3D Model Library-ஐத் தேர்வு செய்யவும்.
+மொழியை Tamil-க்கு மாற்றி ஒரு பொருளைத் தேர்வு செய்யவும்.
+முழு வடிவத்தை இழுத்துச் சுழற்றலாம். “ஆரம்ப வடிவம்” மூலம் எந்த வடிவத்தைத் தேர்வு செய்ய வேண்டும் என்று பார்க்கலாம். “பகுதியின் இலக்கு” அந்தப் பகுதியின் முடிவைக் காட்டும்.
+“Blender-ல் தொடங்கு” தேர்வு செய்த படியில் தொடங்கும். Auto Next தெரியாத படிகளில் சரிபார்த்து Next அழுத்தவும்.
+Back முந்தைய படியைக் காட்டும். செய்த மாற்றத்தை ரத்து செய்ய Ctrl+Z பயன்படுத்தவும்.
+Blender → ROOK → 3D Model Library → Add reference at cursor மூலம் மாதிரியைச் சேர்க்கலாம்.
+Numpad . மூலம் அருகில் பார்க்கலாம். Z → Material Preview மூலம் நிறங்களைப் பார்க்கலாம்.
+பயிற்சியைத் தனியாகச் சேமிக்க Ctrl+Shift+S அழுத்தவும்.
+
+﻿ROOK VISION AI V1.0  |  Blender 5.2  |  created by rookdevstudio
+
+ஒவ்வொரு முறையும் தொடங்குவது எப்படி?
+
+1. முழுக்க offline-ஆக வேலை செய்ய Wi-Fi மற்றும் Ethernet இணைப்பைத் துண்டிக்கவும்.
+   முதலில் README.md-ல் உள்ள நிறுவல் படிகளைப் பின்பற்றவும்.
+2. Windows + E அழுத்தி, மேலே உள்ள address bar-ல் இந்தப் பாதையைப் போட்டு Enter அழுத்தவும்.
+   C:\Projects\BlenderTutor
+3. Start_Blender_Offline.bat-ஐ ஒரே முறை double-click செய்யவும்.
+   Setup.bat, ZIP installation, API key, npm தேவையில்லை.
+   Start.bat மட்டும் திறந்தால் dashboard மட்டும் வரும்.
+4. கருப்பு console window-ஐ மூட வேண்டாம். புதிய Blender window-ஐப் பயன்படுத்தவும்.
+   Splash screen வந்தால் Esc அழுத்தவும். பழைய .blend file வேண்டுமென்றால் இந்த window-ல் File > Open செல்லவும்.
+5. Dashboard வரவில்லை என்றால் console-ல் காட்டும் முழு URL-ஐ browser-ல் திறக்கவும்.
+   பொதுவாக http://127.0.0.1:8769/ வரும். Port மாறினால் console URL தான் சரி.
+   Blender-ல் 3D Viewport > Help > Dashboard மூலமும் திறக்கலாம்.
+
+Wine Glass • 360°
+
+• Blender-ல் Object Mode → 3D Viewport மேலே 360° → Wine Glass.
+  படம் மற்றும் பாதி வடிவம் வரும். Spin 360° அழுத்தினால் glass தயார்.
+• ஏற்கெனவே உள்ள உதாரணத்திற்கு File → Open → Wine_Glass_360.blend.
+  இடது பக்கம் படமும் பாதி outline-உம் இருக்கும். வலது பக்கம் finished model இருக்கும்.
+  இடது outline-ஐத் தேர்வு செய்து Spin 360° அழுத்தவும்.
+• உங்களிடம் நேராக எடுத்த படம் இருந்தால் 360° → Use my image → படம் → Trace.
+  முதலில் அடிப்பகுதியின் நடுவில் கிளிக் செய்யவும். வலது ஓரத்தில் கீழிருந்து
+  மேல் விளிம்பு வரை புள்ளிகள் வைக்கவும். Backspace = கடைசி புள்ளியை நீக்க,
+  Esc = ரத்து செய்ய, Enter = முடிக்க. பிறகு Spin 360° அழுத்தவும்.
+• நடு mouse button பிடித்துச் சுற்றிப் பார்க்கவும். மாற்ற Outline → Tab →
+  ஒரு புள்ளியைத் தேர்வு செய்து G → click → Tab → Spin 360°.
+• F12 மூலம் practice file-ன் வலது glass-ஐ render செய்து பார்க்கலாம்.
+  புதிய பெயரில் save செய்ய Ctrl + Shift + S.
+
+முதல் பயிற்சி
+
+• Dashboard மேலே English பட்டியலில் Tamil தேர்வு செய்யவும்.
+• Blender 3D Viewport மேலே Help திறந்து Guide மற்றும் தமிழ் இரண்டையும் இயக்கவும்.
+• Dashboard > Learning Library > 3D practice models > Robot தேர்வு செய்யவும்.
+• Blender-ல் Object Mode தேர்வு செய்யவும். காலியான இடத்தில் Shift + Right Click மூலம்
+  3D cursor வைக்கவும். வைக்கும் இடத்தில் ஏற்கெனவே model இல்லாமல் பார்த்துக்கொள்ளவும்.
+• முன், பக்கத் தோற்றத்தைப் பார்த்து Guide me in Blender அழுத்தவும்.
+• Add part-ஐ ஒரு முறை அழுத்தவும். பகுதி சேர்ந்ததும் அடுத்த படி தானாக வரும்.
+  கடைசியில் model-ஐச் சுற்றிப் பார்த்து நிறம், அளவு, சிறு விவரங்களைத் திருத்தவும்.
+• Ctrl + Shift + S மூலம் புதிய பெயரில் சேமிக்கவும். பிறகு Ctrl + S பயன்படுத்தலாம்.
+
+உதவி பெறுவது எப்படி?
+
+• Learning Library-ல் பாடத் தலைப்பை அழுத்தினால் குறிப்புகள் திறக்கும்.
+  Guide me அழுத்தினால் படிப்படியாகச் செய்ய வேண்டிய வழிமுறை வரும்.
+  பயிற்சி முடிந்த பின்பு Completed-ஐ நீங்களே tick செய்யவும். தவறினால் tick-ஐ நீக்கலாம்.
+  Progress அதே browser profile, அதே port-ல் இருக்கும். Chat reload செய்தால் மறையும்.
+• புதிய model வேண்டுமானால் Home-ல் பொருளின் பெயரைச் சுருக்கமாக ஆங்கிலத்தில் கொடுத்து
+  Plan 3D model அழுத்தவும். உதாரணம் “wooden cart”. இது முதல் வடிவம் உருவாக்க உதவும்.
+  தனிப்பட்ட AI பதில்களில் தவறு இருக்கலாம். இறுதி model-ஐ நீங்களே சரிபார்க்கவும்.
+• Blender-ல் பொருளைத் தேர்வு செய்து Ask AI-ல் “Why does my bevel pinch?” என்று கேட்கலாம்.
+  ROOK > Read last AI reply மூலம் பதிலை மீண்டும் படிக்கலாம்.
+• Popup வரவில்லை என்றால் mouse-ஐ 3D Viewport உள்ளே நகர்த்தவும். Help > Guide இயக்கவும்.
+  Cursor tip மட்டும் தெரியவில்லை என்றால் ROOK > Toggle cursor tips பயன்படுத்தவும்.
+  ROOK menu இல்லையென்றால் launcher திறந்த புதிய Blender window-ஐப் பார்க்கவும்.
+• Do this step இருந்தால் அந்தச் செயலைத் தொடங்கலாம். சில கருவிகளுக்கு mouse நகர்த்தி
+  click / Enter மூலம் உறுதிசெய்ய வேண்டும். Esc மூலம் ரத்து செய்யலாம்.
+
+வேலையை முடிக்கவும்
+
+File-ஐ save செய்து Blender, Dashboard மூடவும். பிறகு console-ல் Ctrl + C அழுத்தவும்.
+மறுமுறை Start_Blender_Offline.bat மட்டும் போதும். ஒரே நேரத்தில் இரண்டு முறை திறக்க வேண்டாம்.
+
+பிழை இருந்தால்
+
+Check.bat  →  System_Check.txt (Python, Blender, பாடங்கள், Qwen3 checksum).
+Verify_Offline.bat  →  Verification_Report.txt (unit tests, UI logic).
+இந்த இரண்டையும் ஒவ்வொரு முறையும் ஓட்டத் தேவையில்லை.
+
+Quick start in English
+Disconnect from the network for strict offline operation. Run Start_Blender_Offline.bat once.
+Keep the console open. Use the new Blender window and the exact dashboard URL printed there.
+Open Help > Guide in the 3D Viewport. Choose Learning Library > 3D practice models > Robot
+and place the 3D cursor in Object Mode with Shift + right-click before selecting Guide me in Blender.
+Click Add part once. Use Next for review steps.
+Save your work before closing Blender. Stop the console with Ctrl + C.

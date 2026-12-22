@@ -1,0 +1,20 @@
+ROOK VISION AI | 3D Model Library
+Created by rookdevstudio
+
+The update is already installed in the original project on this PC. Start it with Start_Blender_Offline.bat.
+Simple Mode includes five editable unpainted models with animation. In Blender select ROOK > 3D Model Library > Simple Mode. Choose Add animated to include keyframes or Add model to practice on a static copy.
+Detailed includes the five original colored references.
+Coffee Pour is available from the gallery and the ceramic mug. Watch the MP4 or open ROOK_Coffee_Pour.blend. Shift + Left Arrow returns to frame 1. Space plays the 96 frames at 24 fps. Use F12 for the lit camera render.
+The browser interface runs directly from frontend/dist.
+
+Open the 3D Model Library from the left menu. Choose any reference and choose Starting shape, Stage goal or Full model. The step selector and part list let you jump directly to a shape.
+For local instructions, choose Tamil or English. Guide me in Blender starts at the selected step.
+Use Blender's ROOK menu to add an editable copy only if you want one. Use a fresh scene for your own model.
+The .blend files are also in blender/rook_vision_tutor. Open a copy to see the studio lights and camera.
+Each reference is a visual modeling exercise. Part dimensions are in cm and some details are simplified for practice.
+The browser uses WebGL for inspection and a rendered still on devices without WebGL. The Blender materials include details like procedural oak grain.
+
+3D Model Library → ஒரு மாடலைத் தேர்வு செய்யவும் → Tamil → Blender-ல் தொடங்கு.
+ஒவ்வொரு படியையும் நீங்களே செய்து பார்த்து Next அழுத்தவும்.
+மாதிரியை மட்டும் பார்க்க Blender → ROOK → 3D Model Library → Add reference at cursor தேர்வு செய்யவும்.
+புதிய பயிற்சியைச் சேமிக்க Ctrl+Shift+S பயன்படுத்தவும்.
