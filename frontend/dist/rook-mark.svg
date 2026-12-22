@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+ <defs><linearGradient id="jade" x2=".7" y2="1"><stop stop-color="#8cf2cf"/><stop offset="1" stop-color="#2ebc9e"/></linearGradient></defs>
+ <g stroke="url(#jade)" stroke-width="6.6" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M15 55V37H8Q5 37 5 34V14Q5 12 7 12H21Q23 12 23 14V23H34V14Q34 12 36 12H44Q46 12 46 14V23H57V14Q57 12 59 12H73Q75 12 75 14V26L60 38V55L66 64Q68 68 63 68H12Q7 68 10 63Z"/>
+ <path d="M15 55H60"/>
+ </g>
+</svg>
